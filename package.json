@@ -1,0 +1,15 @@
+{
+  "name": "enjidev",
+  "version": "0.1.0",
+  "license": "MIT",
+  "keywords": [
+    "cli",
+    "enjidev"
+  ],
+  "scripts": {
+    "dev": "node --watch index.js"
+  },
+  "bin": {
+    "enjidev": "index.js"
+  }
+}
